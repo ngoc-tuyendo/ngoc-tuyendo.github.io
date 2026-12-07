@@ -251,7 +251,7 @@ h1, h2, h3 {
   display: block;
   object-fit: cover;
   object-position: 51.8% 50%;
-  transform: scale(3.2) translateY(-7%);
+  transform: scale(1.7) translateY(-12%);
 }
 
 .more-info {
