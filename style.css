@@ -237,18 +237,21 @@ h1, h2, h3 {
 }
 
 .avatar {
-  width: 96px;
-  height: 96px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
-  background: var(--navy);
-  color: var(--paper);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: "Source Serif 4", Georgia, serif;
-  font-size: 1.4rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  overflow: hidden;
+  border: 2px solid var(--line);
+  background: var(--tag-bg);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 51.8% 50%;
+  transform: scale(3.2) translateY(-7%);
 }
 
 .more-info {
